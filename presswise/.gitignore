@@ -1,0 +1,80 @@
+# PRESSWISE .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.env
+*.pyc
+
+# ML artifacts
+checkpoints/
+*.pt
+*.ckpt
+*.pth
+wandb/
+mlruns/
+evaluation_results/
+
+# ONNX models (generated, not tracked)
+edge/models/*.onnx
+edge/models/*.onnx_data
+edge/edge_cache.db
+
+# Datasets (large files)
+datasets/synthetic/
+datasets/raw/
+datasets/processed/
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# Logs
+*.log
+logs/
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+*.DS_Store
